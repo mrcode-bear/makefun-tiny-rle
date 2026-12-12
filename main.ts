@@ -1,0 +1,1 @@
+import f from"node:fs";let e=process.env,i=e.MAKEFUN_INPUT_DIR||"/input",o=e.MAKEFUN_OUTPUT_DIR||"/output",n=f.readdirSync(i)[0],s=f.readFileSync(i+"/"+n,"utf8").split("\n");f.writeFileSync(o+"/"+n.slice(0,-2)+"out",s.slice(1,1+ +s[0]).map(l=>l.replace(/(.)\1*/g,m=>m.length+m[0])).join("\n"))
