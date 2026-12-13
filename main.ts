@@ -1,1 +1,2 @@
-import{readdirSync as q,readFileSync as d,writeFileSync as w}from"fs";let n=q("/input")[0],a=d("/input/"+n,"utf8").split("\n");w("/output/"+n.slice(0,-2)+"out",a.slice(1,1+ +a[0]).map(s=>s.replace(/(.)\1*/g,(m,c)=>m.length+c)).join("\n"))
+import{readdirSync as r,readFileSync as d,writeFileSync as w}from"fs";let n=r("/input")[0],a=d("/input/"+n,"utf8").split("\n");
+w("/output/"+n.slice(0,-2)+"out",a.slice(1,1+ +a[0]).map(s=>s.replace(/(.)\1*/g,(m,c)=>m.length+c)).join("\n"))
